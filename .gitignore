@@ -1,0 +1,27 @@
+# Залежності (найважливіше)
+node_modules/
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Збірка (Production)
+dist/
+build/
+out/
+
+# Секрети та налаштування (НЕ ВИВАНТАЖУВАТИ)
+.env
+.env.local
+.env.*.local
+.vscode/
+.idea/
+
+# Системні файли
+.DS_Store
+Thumbs.db
